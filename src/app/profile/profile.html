@@ -1,0 +1,21 @@
+<p>profile works!</p>
+<p>Profile ID: {{profileid}}</p>
+
+<form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+  <label for="username">username:</label>
+  <input id="username" formControlName="username" />
+
+  <label for="email">Email:</label>
+  <input id="email" formControlName="email" />
+
+  <button type="submit" [disabled]="userForm.invalid">Submit</button>
+</form>
+
+<p>{{"USA is SAD" | lowercase | uppercase | slice:0:10 | test}}</p>
+
+<!-- app.component.html -->
+<!-- <form (ngSubmit)="onSubmit()" #userForm="ngForm">
+  <input type="text" name="username" [(ngModel)]="username" required />
+  <input type="email" name="email" [(ngModel)]="email" required />
+  <button type="submit" [disabled]="!userForm.valid">Submit</button>
+</form> -->
